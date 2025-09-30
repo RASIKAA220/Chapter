@@ -1,0 +1,19 @@
+
+package Chapter;
+
+public class program2 {
+
+	public static void main(String[] args) {
+		System.out.println("Hello");
+		System.out.println("I am rasika");
+		System.out.println("I am from pune");
+		System.out.println("I an 20 years old");
+		System.out.println("I am persuing BCA");
+		System.out.println("I am in 3rd year of BCA");
+		System.out.println("listening song "
+				+ "");
+
+	}
+
+
+}
